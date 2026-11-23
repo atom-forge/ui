@@ -4,8 +4,8 @@ Welcome to the documentation for the AtomForge UI component library.
 
 ## Documentation
 
-- **[The UI book](https://books.atom-forge.eu)**: The learning path — mental models, choosing controls, recipes, and pitfalls — embedding the reference below.
-- **[Live showcase](https://ui.atom-forge.eu/)**: Every control running live.
+- **[The UI book](https://books.atomforge.eu)**: The learning path — mental models, choosing controls, recipes, and pitfalls — embedding the reference below.
+- **[Live showcase](https://ui.atomforge.eu/)**: Every control running live.
 
 ## Guides
 
@@ -28,7 +28,7 @@ Rules for developing the library itself — for people and coding agents alike �
 
 ---
 
-For licensing information and other details, please visit **[atom-forge.eu](https://atom-forge.eu)** or subscribe to our **[Substack](https://atomforge.substack.com)**.
+For licensing information and other details, please visit **[atomforge.eu](https://atomforge.eu)** or subscribe to our **[Substack](https://atomforge.substack.com)**.
 
 ---
 

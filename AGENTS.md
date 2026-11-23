@@ -1,6 +1,6 @@
 # Agent Instructions
 
-UI (`@atom-forge/ui`) is a Svelte 5 component library for building admin interfaces and dashboards, styled with Tailwind CSS. The repository also hosts the live component showcase published at https://ui.atom-forge.eu.
+UI (`@atom-forge/ui`) is a Svelte 5 component library for building admin interfaces and dashboards, styled with Tailwind CSS. The repository also hosts the live component showcase published at https://ui.atomforge.eu.
 
 How to use the library — choosing components, usage contracts, and reading routes into the documentation — is described in [`README-AI.md`](README-AI.md). Read it before changing a component's behavior or its documentation.
 

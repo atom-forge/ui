@@ -31,7 +31,7 @@ Standards, structure, and rules for creating and maintaining component documenta
 
 ## Quick Rules
 
-- **Library first**: The published package contains only the library and its documentation; the showcase site (deployed to https://ui.atom-forge.eu) and the development pages in `src/routes` are not part of the package.
+- **Library first**: The published package contains only the library and its documentation; the showcase site (deployed to https://ui.atomforge.eu) and the development pages in `src/routes` are not part of the package.
 - **Documentation**: When modifying a control, **ALWAYS** update its page in `docs/en/` and its translation in `docs/hu/`.
 - **Language**: code and the reference are written in English; `docs/hu/` is the Hungarian translation.
 - **Bun**: Use `bun` for development.

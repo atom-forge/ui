@@ -21,7 +21,7 @@ children:
 # AtomForge UI guide
 
 > [!tip] Live examples
-> Browse the components running live at [ui.atom-forge.eu](https://ui.atom-forge.eu/).
+> Browse the components running live at [ui.atomforge.eu](https://ui.atomforge.eu/).
 
 This book explains **how to think about** `@atom-forge/ui`: what the library is, how its pieces fit together, and where the usual mistakes are. It is a reading path, not a reference.
 

@@ -16,8 +16,8 @@
 		<h1 class="text-4xl md:text-5xl font-black tracking-tight text-canvas-contrast">Every component, running.</h1>
 		<p class="text-muted-contrast leading-relaxed max-w-3xl">Browse the components of the AtomForge UI library with working examples, or open one of the complete showcase applications. Search with <kbd>⌘K</kbd>.</p>
 		<div class="flex flex-wrap gap-3">
-			<a href="https://books.atom-forge.eu/ui/" class="inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-3 font-semibold text-accent-contrast no-underline hover:opacity-90"><Book size={18}/> Read the documentation</a>
-			<a href="https://atom-forge.eu/ui" class="inline-flex items-center gap-2 rounded-lg border border-frame px-5 py-3 font-semibold text-canvas-contrast no-underline hover:border-accent">About the library <ArrowRight size={18}/></a>
+			<a href="https://books.atomforge.eu/ui/" class="inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-3 font-semibold text-accent-contrast no-underline hover:opacity-90"><Book size={18}/> Read the documentation</a>
+			<a href="https://atomforge.eu/ui" class="inline-flex items-center gap-2 rounded-lg border border-frame px-5 py-3 font-semibold text-canvas-contrast no-underline hover:border-accent">About the library <ArrowRight size={18}/></a>
 		</div>
 	</Card>
 

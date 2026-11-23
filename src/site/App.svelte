@@ -22,8 +22,8 @@
 
 	const EXTERNAL: MenuItem[] = [
 		{type: 'separator'},
-		{label: 'Documentation', icon: Book, href: 'https://books.atom-forge.eu/ui/'},
-		{label: 'atom-forge.eu', icon: ExternalLink, href: 'https://atom-forge.eu'},
+		{label: 'Documentation', icon: Book, href: 'https://books.atomforge.eu/ui/'},
+		{label: 'atomforge.eu', icon: ExternalLink, href: 'https://atomforge.eu'},
 		{label: 'GitHub', icon: Github, href: 'https://github.com/atom-forge/ui'},
 		{label: 'Support', icon: Heart, href: 'https://github.com/sponsors/laborci'},
 	];
@@ -131,7 +131,7 @@
 				<Search size={13}/> Search <kbd class="ml-1 opacity-60">⌘K</kbd>
 			</button>
 			<a
-				href="https://books.atom-forge.eu/ui/"
+				href="https://books.atomforge.eu/ui/"
 				class="hidden sm:flex items-center gap-2 text-xs text-muted-contrast border border-frame rounded-lg px-3 py-1.5 hover:bg-secondary transition-colors no-underline"
 			>
 				<Book size={13}/> Documentation
