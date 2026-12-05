@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-05
+
 ### Fixed
 - A click outside an open popup (`ContextMenu`, a menu opened with the Popup manager) now only closes it: the click is stopped in the capture phase and does not also activate the element under the pointer (a row, a card, a link). Clicks inside the popup and its nested submenus work as before. A right click outside still closes the popup and reaches the page, so another context menu can open at once.
 - `Icon` (and so `ContextMenu`, `Button` and every control that draws a component icon) no longer passes the stroke weight as a `stroke` prop to the icon component, only as `strokeWidth`. With `@lucide/svelte` the `stroke` prop is the line colour, so the invalid value made the icons invisible; `lucide-svelte` always overwrote it with its own colour, so nothing changes there.
