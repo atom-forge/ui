@@ -57,7 +57,6 @@
 		{@const Component = definition}
 		<Component size={pxSize}
 		           class={iconClasses}
-		           stroke={strokeWidth}
 		           strokeWidth={strokeWidth}
 		           {...props}
 		/>

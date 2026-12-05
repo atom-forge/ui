@@ -100,6 +100,8 @@ Both methods return a `Promise<any>`. Explicit `resolve()` settles current/pendi
 <Button label="Cancel" ghost onclick={() => popupManager.close()}/>
 ```
 
+A click outside every open popup closes the popup and does nothing else: the container stops it in the capture phase, so the element under the pointer (a row, a card, a link) is not activated too. Clicks inside the popup and its nested popups pass through. A right click outside also closes the popup, but it does reach the page, so another context menu can open right away.
+
 ### Awaiting results
 
 ```ts

@@ -13,6 +13,19 @@
 	}
 
 	let manager = isScoped ? createPopupManager(rootManager) : rootManager;
+
+	/**
+	 * A click outside every open popup only closes the popup: it is swallowed in the capture phase, so it does not also
+	 * reach (and activate) the element under the pointer. Clicks inside a popup, nested submenus included, pass.
+	 */
+	function swallowOutsideClick(event: MouseEvent) {
+		if (!manager?.popup) return;
+		const target = event.target;
+		if (target instanceof Element && target.closest('[data-af-popup]')) return;
+		event.stopPropagation();
+		event.preventDefault();
+		manager.close();
+	}
 </script>
 
 <div class="contents">
@@ -21,7 +34,7 @@
 	{/if}
 </div>
 
-<svelte:window onclick={() => manager.close()} oncontextmenu={() => manager.close()}/>
+<svelte:window onclickcapture={swallowOutsideClick} onclick={() => manager.close()} oncontextmenu={() => manager.close()}/>
 
 {#if manager?.popup}
 	{@const Component = manager.popup.component}

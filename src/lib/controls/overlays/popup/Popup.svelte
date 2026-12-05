@@ -98,6 +98,7 @@
 </script>
 
 <div role="none"
+     data-af-popup
      class="z-10000 fixed transition-top duration-top-16 transition-bottom duration-bottom-16"
      style={style}
      onclick={(e) => e.stopPropagation()}

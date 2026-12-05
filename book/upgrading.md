@@ -7,7 +7,7 @@ This chapter lists the changes that may require action when you move to a newer 
 
 Changes that need no action from you — new controls and exports, fixes, documentation updates — are listed only in the changelog (`CHANGELOG.md`, shipped with the package).
 
-## From 0.0.39 to Unreleased
+## From 0.0.39 to 0.1.0
 
 ### The editors, Gantt and ResourceManager were removed
 

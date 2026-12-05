@@ -100,6 +100,8 @@ Mindkét metódus `Promise<any>`-t ad vissza. Az explicit `resolve()` lezárja a
 <Button label="Cancel" ghost onclick={() => popupManager.close()}/>
 ```
 
+A minden nyitott popupon kívüli kattintás bezárja a popupot, és mást nem csinál: a konténer a capture fázisban megállítja, így a mutató alatti elem (sor, kártya, link) nem aktiválódik. A popupon és a beágyazott popupjain belüli kattintások átmennek. A kívüli jobb klikk is bezárja a popupot, de eljut az oldalig, így rögtön nyílhat egy másik helyi menü.
+
 ### Eredmények megvárása
 
 ```ts
