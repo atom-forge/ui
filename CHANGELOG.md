@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- SvelteKit 3 support: the `@sveltejs/kit` peer dependency is now `^2.0.0 || ^3.0.0`, so projects on SvelteKit 3 install the package without a peer warning. Projects on SvelteKit 2 need no change.
+- Development moved to SvelteKit 3 (`@sveltejs/kit` 3.5, `@sveltejs/vite-plugin-svelte` 7, Vite 8, `@sveltejs/package` 3, TypeScript 6, Svelte 5.60, Tailwind 4.3). The configuration moved from `svelte.config.js` (no longer read by SvelteKit 3) into the `sveltekit()` plugin options in `vite.config.ts`; `tsconfig.json` extends `$app/tsconfig`.
+
 ## [0.1.1] - 2026-12-05
 
 ### Fixed

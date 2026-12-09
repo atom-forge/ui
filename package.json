@@ -66,25 +66,25 @@
 		}
 	},
 	"peerDependencies": {
-		"@sveltejs/kit": "^2.0.0",
+		"@sveltejs/kit": "^2.0.0 || ^3.0.0",
 		"svelte": "^5.0.0"
 	},
 	"devDependencies": {
 		"@atom-forge/ship": "0.3.0",
-		"@sveltejs/adapter-static": "^4.0.0",
-		"@sveltejs/kit": "^2.49.1",
-		"@sveltejs/package": "^2.5.7",
-		"@sveltejs/vite-plugin-svelte": "^6.2.1",
+		"@sveltejs/adapter-static": "^4.0.1",
+		"@sveltejs/kit": "^3.5.2",
+		"@sveltejs/package": "^3.0.3",
+		"@sveltejs/vite-plugin-svelte": "^7.3.3",
 		"@tailwindcss/forms": "^0.5.10",
 		"@tailwindcss/typography": "^0.5.20",
-		"@tailwindcss/vite": "^4.1.17",
+		"@tailwindcss/vite": "^4.3.5",
 		"publint": "^0.3.15",
-		"svelte": "^5.45.6",
-		"svelte-check": "^4.3.4",
+		"svelte": "^5.60.2",
+		"svelte-check": "^4.7.9",
 		"svelte-language-server": "^0.17.29",
-		"tailwindcss": "^4.1.17",
-		"typescript": "^5.9.3",
-		"vite": "^7.2.6"
+		"tailwindcss": "^4.3.5",
+		"typescript": "^6.0.3",
+		"vite": "^8.4.2"
 	},
 	"keywords": [
 		"svelte"
