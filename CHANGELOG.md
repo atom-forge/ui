@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-22
+
 ### Fixed
 - The components import each lucide icon from its own file (`lucide-svelte/icons/<name>`) instead of the package root. Importing the root made a consuming app's Vite dev server compile all ~1700 icons, in its dependency pre-bundling and in server-side rendering, which cost hundreds of MB of memory and a slower start; now only the 42 icons the library uses are loaded. Rendering and the public API are unchanged. The coding standards (`AGENTS/contribution/coding-standards.md`) now require per-icon imports.
 
