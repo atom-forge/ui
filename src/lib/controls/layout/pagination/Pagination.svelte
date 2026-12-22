@@ -1,7 +1,8 @@
 <script lang="ts">
 	import type {ClassProp, XOR} from '@atom-forge/svelte-helpers';
 	import {twMerge} from "tailwind-merge";
-	import {ChevronLeft, ChevronRight} from "lucide-svelte";
+	import ChevronLeft from "lucide-svelte/icons/chevron-left";
+	import ChevronRight from "lucide-svelte/icons/chevron-right";
 
 	let {
 		page,

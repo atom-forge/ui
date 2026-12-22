@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { Accordion, AccordionItem } from '../../layout/accordion';
 	import { Card } from '../../display/card';
-	import { Code } from "lucide-svelte";
+	import Code from "lucide-svelte/icons/code";
 	import type { Component } from "svelte";
 	import { twMerge } from "tailwind-merge";
 	import DocShowCode from "./DocShowCode.svelte";

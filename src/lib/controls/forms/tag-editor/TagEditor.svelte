@@ -3,7 +3,7 @@
 	import type {Snippet} from 'svelte';
 	import {untrack} from 'svelte';
 	import {twMerge} from 'tailwind-merge';
-	import {X} from 'lucide-svelte';
+	import X from 'lucide-svelte/icons/x';
 	import {Icon} from '../../general/icon';
 	import {getPopupManager} from '../../overlays/popup';
 	import SortableList from '../../data/sortable/SortableList.svelte';

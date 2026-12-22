@@ -3,7 +3,8 @@
 	import { Icon } from '../../general/icon';
 	import DatePopover from './DatePopover.svelte';
 	import type { XOR } from '@atom-forge/svelte-helpers';
-	import { Calendar, X } from 'lucide-svelte';
+	import Calendar from 'lucide-svelte/icons/calendar';
+	import X from 'lucide-svelte/icons/x';
 	import { untrack } from 'svelte';
 	import { twMerge } from 'tailwind-merge';
 

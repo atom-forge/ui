@@ -4,7 +4,7 @@
 	import {defineIcon, Icon} from "../../general/icon";
 	import {getPopupManager, PopupContainer} from "../popup";
 	import {twMerge} from "tailwind-merge";
-	import {ChevronRight} from 'lucide-svelte';
+	import ChevronRight from 'lucide-svelte/icons/chevron-right';
 	import ContextMenu from './ContextMenu.svelte';
 	import {type ContextMenuItemConfig, type ContextMenuItemConfigAny} from "./types";
 

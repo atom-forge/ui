@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type {Snippet} from 'svelte';
 	import {tick} from 'svelte';
-	import {Search} from 'lucide-svelte';
+	import Search from 'lucide-svelte/icons/search';
 	import {Kbd} from '../controls/general/kbd';
 	import Spinner from './Spinner.svelte';
 	import {Card, type ClassProp, EmptyState, Icon, type IconDefinition} from '..';

@@ -1,5 +1,9 @@
 <script lang="ts">
-	import {TriangleAlert, Check, CircleX, Info, X} from 'lucide-svelte';
+	import TriangleAlert from 'lucide-svelte/icons/triangle-alert';
+	import Check from 'lucide-svelte/icons/check';
+	import CircleX from 'lucide-svelte/icons/circle-x';
+	import Info from 'lucide-svelte/icons/info';
+	import X from 'lucide-svelte/icons/x';
 	import {untrack} from "svelte";
 	import {fade, slide} from 'svelte/transition';
 	import {Button} from '../../general/button';

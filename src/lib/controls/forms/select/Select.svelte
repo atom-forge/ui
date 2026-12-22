@@ -27,7 +27,8 @@
 	import type {Snippet} from 'svelte';
 	import {untrack, onMount} from 'svelte'; // Added onMount
 	import {twMerge} from 'tailwind-merge';
-	import {ChevronDown, X} from 'lucide-svelte';
+	import ChevronDown from 'lucide-svelte/icons/chevron-down';
+	import X from 'lucide-svelte/icons/x';
 	import {Icon} from '../../general/icon';
 	import {Button} from '../../general/button';
 	import {getPopupManager} from '../../overlays/popup';

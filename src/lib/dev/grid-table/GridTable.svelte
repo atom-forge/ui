@@ -5,7 +5,9 @@
 	import {getPopupManager} from '../../controls/overlays/popup';
 	import TableSettings from '../../controls/data/table/TableSettings.svelte';
 	import type {ColumnDef} from '../../controls/data/table/types';
-	import {ArrowDown, ArrowUp, ArrowUpDown} from 'lucide-svelte';
+	import ArrowDown from 'lucide-svelte/icons/arrow-down';
+	import ArrowUp from 'lucide-svelte/icons/arrow-up';
+	import ArrowUpDown from 'lucide-svelte/icons/arrow-up-down';
 
 	const popupManager = getPopupManager();
 

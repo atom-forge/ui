@@ -4,7 +4,7 @@
 	import type {ClassProp} from '@atom-forge/svelte-helpers';
 	import type {Snippet} from 'svelte';
 	import {Icon} from '../../general/icon';
-	import {X} from 'lucide-svelte';
+	import X from 'lucide-svelte/icons/x';
 
 	let {
 		active          = $bindable(false),

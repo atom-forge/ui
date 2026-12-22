@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Accordion, AccordionItem } from '../../layout/accordion';
-	import { Binary } from "lucide-svelte";
+	import Binary from "lucide-svelte/icons/binary";
 	import type { Snippet } from "svelte";
 	import { twMerge } from "tailwind-merge";
 

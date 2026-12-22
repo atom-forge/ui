@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type {Snippet} from 'svelte';
 	import {twMerge} from 'tailwind-merge';
-	import {Plus} from 'lucide-svelte';
+	import Plus from 'lucide-svelte/icons/plus';
 	import {Icon} from '../../general/icon';
 	import SelectPopup, {type FlatItem} from '../../../helpers/SelectPopup.svelte';
 	import {getPopupManager} from '../../overlays/popup';
