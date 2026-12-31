@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Development moved from Bun to pnpm for package management (`pnpm-lock.yaml` replaces `bun.lock`, also in the publish workflow and the showcase deploy); scripts still run with Bun. The published package is not affected.
+
 ## [0.1.3] - 2026-12-22
 
 ### Fixed

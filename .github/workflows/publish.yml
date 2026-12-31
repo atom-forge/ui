@@ -20,8 +20,11 @@ jobs:
           node-version: 24
           registry-url: 'https://registry.npmjs.org'
           package-manager-cache: false
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 12.30.1
       - uses: oven-sh/setup-bun@v2
-      - run: bun install --frozen-lockfile
+      - run: pnpm install --frozen-lockfile
       # The tag, package.json version and changelog entry must agree; the release is cut by `bun run pub` (Ship).
       - run: bun ./node_modules/@atom-forge/ship/bin/ship-it.js validate
       - run: bun run prepack

@@ -3,7 +3,7 @@
   "path": "/srv/projects/atomforge/ui",
   "artifact": "build",
   "build_commands": [
-    ["bun", "install", "--frozen-lockfile"],
+    ["pnpm", "install", "--frozen-lockfile"],
     ["bun", "run", "build"]
   ]
 }
