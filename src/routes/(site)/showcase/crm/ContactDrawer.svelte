@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {Avatar, Button, Chip, Input, NativeSelect, TagEditor, Textarea, getDrawerManager, getToastManager, defineIcon, Field} from "@atom-forge/ui";
-	import {Mail, Phone, Building, Trash, Save} from 'lucide-svelte';
+	import {Mail, Phone, Building, Trash, Save} from '@lucide/svelte';
 
 	const drawer = getDrawerManager();
 	const toast = getToastManager();

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {Tab, TabList, TabPanel, TabPanels, Tabs} from "@atom-forge/ui";
-	import {Building, Calendar, Files, Rss} from "lucide-svelte";
+	import {Building, Calendar, Files, Rss} from "@lucide/svelte";
 	import FeedTab from "./widgets/FeedTab.svelte";
 	import LeaveTab from "./widgets/LeaveTab.svelte";
 	import BookingTab from "./widgets/BookingTab.svelte";

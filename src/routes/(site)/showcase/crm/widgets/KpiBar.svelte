@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {Card, FlipCard, BarChart} from "@atom-forge/ui";
-	import {ArrowUpRight, ArrowDownRight, Store, CircleDollarSign, Handshake, Users} from 'lucide-svelte';
+	import {ArrowUpRight, ArrowDownRight, Store, CircleDollarSign, Handshake, Users} from '@lucide/svelte';
 
 	const kpis = [
 		{

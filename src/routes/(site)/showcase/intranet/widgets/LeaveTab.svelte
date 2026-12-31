@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {Avatar, Button, Card, Chip, NativeSelect, Pagination, ProgressBar, Table, Tooltip, getModalManager, type ColumnDef, Field} from "@atom-forge/ui";
-	import {CalendarPlus} from "lucide-svelte";
+	import {CalendarPlus} from "@lucide/svelte";
 	import RequestLeaveModal from "./RequestLeaveModal.svelte";
 
 	const modal = getModalManager();

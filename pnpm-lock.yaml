@@ -14,15 +14,15 @@ importers:
       '@atom-forge/svelte-helpers':
         specifier: ^0.0.4
         version: 0.0.4(svelte@5.60.2)
+      '@lucide/svelte':
+        specifier: ~1.96.0 || ^1.98.0
+        version: 1.96.0(svelte@5.60.2)
       chart.js:
         specifier: ^4.5.1
         version: 4.5.1
       esm-env:
         specifier: ^1.2.2
         version: 1.2.2
-      lucide-svelte:
-        specifier: ^0.561.0
-        version: 0.561.0(svelte@5.60.2)
       marked:
         specifier: ^17.0.4
         version: 17.0.5
@@ -132,6 +132,11 @@ packages:
 
   '@kurkle/color@0.3.4':
     resolution: {integrity: sha512-M5UknZPHRu3DEDWoipU6sE8PdkZ6Z/S+v4dD+Ke8IaNlpdSQah50lz1KtcFBa2vsdOnwbbnxJwVM4wty6udA5w==}
+
+  '@lucide/svelte@1.96.0':
+    resolution: {integrity: sha512-09vECdzXYnTJjpWJ4UXd0o8ASHncTxHi8nF9RyIx/E0s8JK51PQIbr2+Unbu8PpnDDR7PJmDEb9CktdepF/ulA==}
+    peerDependencies:
+      svelte: ^5
 
   '@oxc-project/types@0.161.0':
     resolution: {integrity: sha512-9vJdwWhmlmA/bqykS4fdREI7aDvCjoYucXAB8ARsIZWFLx/1NeNXhTPgQab6ZuDp99exJXBlY1mY/oJf7rXYqg==}
@@ -607,12 +612,6 @@ packages:
   lodash@4.17.23:
     resolution: {integrity: sha512-LgVTMpQtIopCi79SJeDiP0TfWi5CNEc/L/aRdTh3yIvmZXTnheWpKjSZhnvMl8iXbC1tFg9gdHHDMLoV7CnG+w==}
 
-  lucide-svelte@0.561.0:
-    resolution: {integrity: sha512-LxKemRvPNMNBjBa7JIVd4gZzBrTtwG1JA2ohpdM15jpQDcZCFWKyJz8eG1McaD0bq2weufkYSuVWQLclmmdUlw==}
-    deprecated: Package deprecated. Please use @lucide/svelte instead.
-    peerDependencies:
-      svelte: ^3 || ^4 || ^5.0.0-next.42
-
   magic-string@0.30.21:
     resolution: {integrity: sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ==}
 
@@ -933,6 +932,10 @@ snapshots:
       '@jridgewell/sourcemap-codec': 1.6.0
 
   '@kurkle/color@0.3.4': {}
+
+  '@lucide/svelte@1.96.0(svelte@5.60.2)':
+    dependencies:
+      svelte: 5.60.2
 
   '@oxc-project/types@0.161.0': {}
 
@@ -1268,10 +1271,6 @@ snapshots:
   locate-character@3.0.0: {}
 
   lodash@4.17.23: {}
-
-  lucide-svelte@0.561.0(svelte@5.60.2):
-    dependencies:
-      svelte: 5.60.2
 
   magic-string@0.30.21:
     dependencies:

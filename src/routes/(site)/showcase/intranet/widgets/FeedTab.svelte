@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {Avatar, AvatarGroup, Button, Card, Chip, Collapsible, Input, Tooltip, getToastManager, Field} from "@atom-forge/ui";
-	import {Bookmark, MessageCircle, Image as Photo, Send, ThumbsUp} from "lucide-svelte";
+	import {Bookmark, MessageCircle, Image as Photo, Send, ThumbsUp} from "@lucide/svelte";
 
 	const toast = getToastManager();
 

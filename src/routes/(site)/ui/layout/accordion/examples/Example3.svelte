@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Accordion, AccordionItem } from "@atom-forge/ui";
-	import {Home} from "lucide-svelte";
+	import {Home} from "@lucide/svelte";
 </script>
 
 <div class="space-y-2 flex flex-col w-full">

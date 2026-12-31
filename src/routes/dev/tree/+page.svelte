@@ -1,5 +1,5 @@
 <script lang="ts">
-	import {FileText, Folder, Image, Lock, RotateCcw} from 'lucide-svelte';
+	import {FileText, Folder, Image, Lock, RotateCcw} from '@lucide/svelte';
 	import {Button} from '../../../lib/controls/general/button';
 	import {Icon} from '../../../lib/controls/general/icon';
 	import {TreeView, type TreeMove, type TreeNode} from '../../../lib/controls/layout/tree';

@@ -9,6 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - Development moved from Bun to pnpm for package management (`pnpm-lock.yaml` replaces `bun.lock`, also in the publish workflow and the showcase deploy); scripts still run with Bun. The published package is not affected.
+- The icons come from `@lucide/svelte`, the successor of the deprecated `lucide-svelte`, which is no longer a dependency. The built-in icons and the public API are the same; a few drawings may differ slightly where Lucide redrew them. The accepted range leaves out `@lucide/svelte` 1.97.0, whose per-icon import paths are broken. As before, an application that imports icons itself declares the icon package in its own dependencies.
+- The documentation, the coding standards and the showcase use `@lucide/svelte`. It has no brand icons, so the showcase draws the GitHub mark itself.
+
+### Fixed
+- `IconComponent` (and so `IconDefinition` and every `icon` prop) accepts Svelte 5 function components, such as the icons of `@lucide/svelte`; before, type checking rejected them although they rendered. Class-typed icons (`lucide-svelte`) are still accepted.
 
 ## [0.1.3] - 2026-12-22
 

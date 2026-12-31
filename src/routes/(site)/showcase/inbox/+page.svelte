@@ -3,7 +3,7 @@
 	import {
 		Archive, ArrowLeft, Inbox, Paperclip, RefreshCw,
 		Search, Send, Settings, Star, Trash
-	} from "lucide-svelte";
+	} from "@lucide/svelte";
 	import SettingsDrawer from './SettingsDrawer.svelte';
 
 	const toast = getToastManager();

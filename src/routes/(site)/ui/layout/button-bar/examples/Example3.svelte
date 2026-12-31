@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {Button, ButtonBar, ButtonBarItem, Slider, Switch} from "@atom-forge/ui";
-	import {Settings} from "lucide-svelte";
+	import {Settings} from "@lucide/svelte";
 
 	let enabled = $state(true);
 	let volume = $state(60);

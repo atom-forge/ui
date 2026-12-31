@@ -115,12 +115,12 @@ Use `micro` for tight spaces like table row actions, card footers, or inline mov
 
 ## Icons
 
-Pass any `lucide-svelte` icon component directly — no wrapper needed.
+Pass any `@lucide/svelte` icon component directly — no wrapper needed.
 Providing only `icon` (no `label`, `endIcon`, or `children`) automatically makes the button square.
 
 ```sveltehtml
 <script lang="ts">
-  import { Plus, ArrowRight, Trash } from 'lucide-svelte';
+  import { Plus, ArrowRight, Trash } from '@lucide/svelte';
 </script>
 
 <Button icon={Plus} label="Add item" />
@@ -214,7 +214,7 @@ Classes are merged with `twMerge`, so they cleanly override conflicting defaults
 ```sveltehtml
 <script lang="ts">
 import { ButtonBar, Button } from '@atom-forge/ui';
-import { Bold, Italic, Underline } from 'lucide-svelte';
+import { Bold, Italic, Underline } from '@lucide/svelte';
 </script>
 
 <ButtonBar>

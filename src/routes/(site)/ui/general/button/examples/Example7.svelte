@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {Button} from "@atom-forge/ui";
-	import {Plus, ArrowRight} from "lucide-svelte";
+	import {Plus, ArrowRight} from "@lucide/svelte";
 </script>
 
 <div class="flex flex-wrap items-center gap-3">

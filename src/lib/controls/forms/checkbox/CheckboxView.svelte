@@ -1,8 +1,8 @@
 <script lang="ts">
 	import type { ClassProp } from '@atom-forge/svelte-helpers';
 	import { Icon } from '../../general/icon';
-	import Check from 'lucide-svelte/icons/check';
-	import Minus from 'lucide-svelte/icons/minus';
+	import Check from '@lucide/svelte/icons/check';
+	import Minus from '@lucide/svelte/icons/minus';
 	import { twMerge } from 'tailwind-merge';
 
 	type Status = 'checked' | 'some' | 'unchecked';

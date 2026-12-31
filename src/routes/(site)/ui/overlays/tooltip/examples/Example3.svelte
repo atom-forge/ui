@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Tooltip, Button } from "@atom-forge/ui";
-	import { Star, User } from "lucide-svelte";
+	import { Star, User } from "@lucide/svelte";
 </script>
 
 <div class="flex gap-3 items-center flex-wrap">

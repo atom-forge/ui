@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Accordion, AccordionItem } from "@atom-forge/ui";
-	import {Settings, User} from "lucide-svelte";
+	import {Settings, User} from "@lucide/svelte";
 </script>
 
 <Accordion>

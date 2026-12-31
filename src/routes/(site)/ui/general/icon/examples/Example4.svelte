@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Icon } from "@atom-forge/ui";
-	import { User } from "lucide-svelte";
+	import { User } from "@lucide/svelte";
 </script>
 
 <div class="flex gap-4 items-center">

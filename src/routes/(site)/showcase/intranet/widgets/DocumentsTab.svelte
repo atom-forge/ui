@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {Accordion, AccordionItem, Avatar, Button, Card, Chip, Input, NativeSelect, Tooltip, getToastManager, Field} from "@atom-forge/ui";
-	import {Download, Eye, File, FileSpreadsheet, FileText, FileX, Search} from "lucide-svelte";
+	import {Download, Eye, File, FileSpreadsheet, FileText, FileX, Search} from "@lucide/svelte";
 
 	const toast = getToastManager();
 

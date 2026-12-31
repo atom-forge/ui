@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { twMerge } from 'tailwind-merge';
 	import { untrack } from 'svelte';
-	import Check from 'lucide-svelte/icons/check';
+	import Check from '@lucide/svelte/icons/check';
 	import type { ClassProp } from '@atom-forge/svelte-helpers';
 
 	export type Step = { id: string; label: string; description?: string };

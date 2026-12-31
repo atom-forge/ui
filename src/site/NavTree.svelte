@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Icon } from '@atom-forge/ui';
-	import { ChevronRight } from 'lucide-svelte';
+	import { ChevronRight } from '@lucide/svelte';
 	import { twMerge } from 'tailwind-merge';
 	import type { MenuItem } from './nav-types';
 

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {Avatar, Card, Chip, Button, getModalManager, getToastManager, SortableGroup, SortableList} from "@atom-forge/ui";
-	import {ArrowRight, ArrowUp, ArrowDown, MoreHorizontal, Building, CircleDollarSign, Clock} from 'lucide-svelte';
+	import {ArrowRight, ArrowUp, ArrowDown, MoreHorizontal, Building, CircleDollarSign, Clock} from '@lucide/svelte';
 	import {as} from "@atom-forge/ui";
 
 

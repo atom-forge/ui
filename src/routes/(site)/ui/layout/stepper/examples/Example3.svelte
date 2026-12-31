@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { Button, Stepper } from '@atom-forge/ui';
 	import type { Step } from '@atom-forge/ui';
-	import { ChevronLeft, ChevronRight } from 'lucide-svelte';
+	import { ChevronLeft, ChevronRight } from '@lucide/svelte';
 
 	const steps: Step[] = [
 		{ id: 'account', label: 'Account' },

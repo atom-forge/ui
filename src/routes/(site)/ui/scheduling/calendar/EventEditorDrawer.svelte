@@ -2,7 +2,7 @@
 	import { Button, Checkbox, Input, getDrawerManager } from '@atom-forge/ui';
 	import type { CalendarTypes } from '@atom-forge/ui';
 	import { untrack } from 'svelte';
-	 	import { X, Trash2, Save } from 'lucide-svelte'; 	
+	 	import { X, Trash2, Save } from '@lucide/svelte'; 	
 
 	let {
 		event,

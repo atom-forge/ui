@@ -40,7 +40,7 @@ Direction props (`left`, `right`, `top`, `bottom`) are mutually exclusive; provi
 ```sveltehtml
 <script lang="ts">
   import { Timeline } from '@atom-forge/ui';
-  import { CheckCircle, Circle } from 'lucide-svelte';
+  import { CheckCircle, Circle } from '@lucide/svelte';
 
   const tasks = [
     { label: 'Design', done: true },

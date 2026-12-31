@@ -2,7 +2,7 @@
 	import {useFieldControl} from '../field/field-context';
 	import type {XOR} from '@atom-forge/svelte-helpers';
 	import {untrack} from 'svelte';
-	import ChevronDown from 'lucide-svelte/icons/chevron-down';
+	import ChevronDown from '@lucide/svelte/icons/chevron-down';
 	import {Icon} from "../../general/icon";
 	import {twMerge} from 'tailwind-merge';
 

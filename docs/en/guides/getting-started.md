@@ -12,7 +12,7 @@ AI coding agents: start with the [AI Consumer Entry Point](../../../README-AI.md
 - SvelteKit
 - Tailwind CSS 4
 
-Svelte and SvelteKit are declared peer dependencies. Tailwind CSS 4 is part of the consuming application's styling setup. The library declares `lucide-svelte` and `tailwind-merge` as dependencies; if your application imports either directly, declare it in your application's dependencies too.
+Svelte and SvelteKit are declared peer dependencies. Tailwind CSS 4 is part of the consuming application's styling setup. The library declares `@lucide/svelte` and `tailwind-merge` as dependencies; if your application imports either directly, declare it in your application's dependencies too.
 
 ### Optional: prose components (`content/prose`)
 
@@ -159,7 +159,7 @@ The namespace's properties are readonly in TypeScript and preserve the original 
 ```sveltehtml
 <script lang="ts">
   import { Button } from '@atom-forge/ui';
-  import { Plus, Trash } from 'lucide-svelte';
+  import { Plus, Trash } from '@lucide/svelte';
 </script>
 
 <Button label="Add item" icon={Plus}/>
@@ -177,7 +177,7 @@ The namespace's properties are readonly in TypeScript and preserve the original 
 ```sveltehtml
 <script lang="ts">
   import { getThemeManager, Switch } from '@atom-forge/ui';
-  import { Moon, Sun } from 'lucide-svelte';
+  import { Moon, Sun } from '@lucide/svelte';
 
   const theme = getThemeManager();
 </script>

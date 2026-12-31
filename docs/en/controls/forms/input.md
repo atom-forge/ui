@@ -44,7 +44,7 @@ import { Input } from '@atom-forge/ui';
 ```sveltehtml
 <script lang="ts">
   import { Input } from '@atom-forge/ui';
-  import { Search as IconSearch } from 'lucide-svelte';
+  import { Search as IconSearch } from '@lucide/svelte';
 
   let name = $state('');
   let age = $state('');

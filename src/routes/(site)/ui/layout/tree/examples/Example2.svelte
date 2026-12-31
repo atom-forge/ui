@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Button, Icon, getToastManager, TreeView } from "@atom-forge/ui";
-	import {Plus, Users} from "lucide-svelte";
+	import {Plus, Users} from "@lucide/svelte";
 
 	const toastManager = getToastManager();
 

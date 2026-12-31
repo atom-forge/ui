@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { EmptyState, Button, defineIcon, getToastManager } from '@atom-forge/ui';
-	import { FilePlus, UserPlus } from 'lucide-svelte';
+	import { FilePlus, UserPlus } from '@lucide/svelte';
 
 	const toast = getToastManager();
 </script>

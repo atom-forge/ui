@@ -3,8 +3,8 @@
 	import { Icon } from '../../general/icon';
 	import TimePopover from './TimePopover.svelte';
 	import type { XOR } from '@atom-forge/svelte-helpers';
-	import Clock from 'lucide-svelte/icons/clock';
-	import X from 'lucide-svelte/icons/x';
+	import Clock from '@lucide/svelte/icons/clock';
+	import X from '@lucide/svelte/icons/x';
 	import { untrack } from 'svelte';
 	import { twMerge } from 'tailwind-merge';
 

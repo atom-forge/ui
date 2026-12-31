@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {Button, ButtonBar, Input} from "@atom-forge/ui";
-	import {Search} from "lucide-svelte";
+	import {Search} from "@lucide/svelte";
 
 	let query = $state('');
 </script>

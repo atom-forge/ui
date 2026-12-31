@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {Zen, Field, FieldGroup, FieldSpan, Input, Textarea, Button, Card} from '@atom-forge/ui';
-	import {Maximize} from 'lucide-svelte';
+	import {Maximize} from '@lucide/svelte';
 
 	let active = $state(false);
 	let name = $state('');

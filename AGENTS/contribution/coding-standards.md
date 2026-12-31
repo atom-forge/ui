@@ -50,19 +50,19 @@ import {Icon} from '../../general/icon';
 
 Import a library module from its own folder, not from the root barrel (`../../../index`): the barrel imports every control, and importing it from inside the library can create circular imports that fail at runtime (`Cannot access '…' before initialization`). External packages, including `@atom-forge/svelte-helpers`, are imported by package name.
 
-Import each lucide icon from its own file, never from the package root: the root re-exports all ~1700 icons, and in a consuming app's dev server Vite compiles every one of them (hundreds of MB of memory and a slower start). Type-only imports (`import type {IconProps} from 'lucide-svelte'`) are fine, they are erased at build time.
+Import each lucide icon from its own file, never from the package root: the root re-exports all ~1700 icons, and in a consuming app's dev server Vite compiles every one of them (hundreds of MB of memory and a slower start). Type-only imports (`import type {IconProps} from '@lucide/svelte'`) are fine, they are erased at build time.
 
 ❌ Never:
 
 ```ts
-import {ChevronDown, X} from 'lucide-svelte';
+import {ChevronDown, X} from '@lucide/svelte';
 ```
 
 ✅ Use:
 
 ```ts
-import ChevronDown from 'lucide-svelte/icons/chevron-down';
-import X from 'lucide-svelte/icons/x';
+import ChevronDown from '@lucide/svelte/icons/chevron-down';
+import X from '@lucide/svelte/icons/x';
 ```
 
 ---

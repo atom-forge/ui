@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Select, MultiSelect } from '@atom-forge/ui';
-	import { Filter } from 'lucide-svelte';
+	import { Filter } from '@lucide/svelte';
 
 	const options = [
 		{ value: 'open', label: 'Open' },

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Icon, defineIcon } from "@atom-forge/ui";
-	import { Heart } from "lucide-svelte";
+	import { Heart } from "@lucide/svelte";
 </script>
 
 <div class="flex gap-4">

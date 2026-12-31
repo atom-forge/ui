@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {Avatar, Button, ButtonBar, Card, Chip, ProgressBar, Tooltip, getModalManager} from "@atom-forge/ui";
-	import {Building, Laptop, ParkingCircle, Plus} from "lucide-svelte";
+	import {Building, Laptop, ParkingCircle, Plus} from "@lucide/svelte";
 	import BookingModal from "./BookingModal.svelte";
 
 	const modal = getModalManager();

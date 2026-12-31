@@ -1,12 +1,12 @@
 # Icon
 
-A thin wrapper around `lucide-svelte`, inline SVG, and SVG URL icons with unified sizing and support for `IconDefinition` modifiers.
+A thin wrapper around `@lucide/svelte`, inline SVG, and SVG URL icons with unified sizing and support for `IconDefinition` modifiers.
 
 ## Import
 
 ```ts
 import { Icon, defineIcon, svgIcon } from '@atom-forge/ui';
-import { Plus } from 'lucide-svelte';
+import { Plus } from '@lucide/svelte';
 ```
 
 ---

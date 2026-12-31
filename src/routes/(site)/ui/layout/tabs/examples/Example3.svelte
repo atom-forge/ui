@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Tab, TabList, TabPanel, TabPanels, Tabs } from '@atom-forge/ui';
-	import {AlertCircle, CircleCheck, Info} from 'lucide-svelte';
+	import {AlertCircle, CircleCheck, Info} from '@lucide/svelte';
 </script>
 
 <Tabs initialTabId="tab1" variant="button">

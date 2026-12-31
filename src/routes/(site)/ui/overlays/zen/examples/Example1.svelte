@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Zen, Field, Textarea, Button } from '@atom-forge/ui';
-	import { Maximize } from 'lucide-svelte';
+	import { Maximize } from '@lucide/svelte';
 
 	let text = $state('Start writing your masterpiece here...\n\nThe zen mode gives you a distraction-free environment to focus on your todo.');
 	let zenActive = $state(false);

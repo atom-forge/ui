@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Button, Icon } from "@atom-forge/ui";
-	import {Smile} from "lucide-svelte";
+	import {Smile} from "@lucide/svelte";
 
 	let { name = 'Guest', onclose = () => {} }: {
 		name?: string;

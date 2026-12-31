@@ -2,7 +2,7 @@
 	import { Calendar, Checkbox, DocApiBlock, DocApiTable, Icon, ProseDivider, ProsePage, ProseParagraph, ProseTitle, calendar, getDrawerManager, type PropDef } from '@atom-forge/ui';
 	import type { CalendarTypes } from '@atom-forge/ui';
 
-	import { Briefcase, Users, Flame, Star, ChevronLeft, ChevronRight } from 'lucide-svelte';
+	import { Briefcase, Users, Flame, Star, ChevronLeft, ChevronRight } from '@lucide/svelte';
 
 	import EventEditorDrawer from './EventEditorDrawer.svelte';
 

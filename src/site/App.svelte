@@ -1,7 +1,8 @@
 <script lang="ts">
 	import {Atom, Button, CommandPalette, defineIcon, getDrawerManager, getModalManager} from "@atom-forge/ui";
 	import {page} from "$app/state";
-	import {Book, ExternalLink, Github, Heart, Menu, Search} from "lucide-svelte";
+	import {Book, ExternalLink, Heart, Menu, Search} from "@lucide/svelte";
+	import Github from "./GithubIcon.svelte";
 	import type {Snippet} from "svelte";
 	import NavDesktop from "./NavDesktop.svelte";
 	import NavMobile from "./NavMobile.svelte";

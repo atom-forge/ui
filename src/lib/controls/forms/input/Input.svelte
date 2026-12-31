@@ -3,8 +3,8 @@
 	import {type AnyProp, type ClassProp, type XOR} from '@atom-forge/svelte-helpers';
 	import {defineIcon, Icon, type IconDefinition} from "../../general/icon";
 	import {twMerge} from "tailwind-merge";
-	import Eye from 'lucide-svelte/icons/eye';
-	import EyeOff from 'lucide-svelte/icons/eye-off';
+	import Eye from '@lucide/svelte/icons/eye';
+	import EyeOff from '@lucide/svelte/icons/eye-off';
 	import type {Snippet} from 'svelte';
 	import {untrack} from 'svelte';
 

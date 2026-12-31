@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Badge, Button, defineIcon } from '@atom-forge/ui';
-	import { Bell, Mail, Settings, User } from 'lucide-svelte';
+	import { Bell, Mail, Settings, User } from '@lucide/svelte';
 </script>
 
 <div class="flex flex-wrap gap-8 items-center">

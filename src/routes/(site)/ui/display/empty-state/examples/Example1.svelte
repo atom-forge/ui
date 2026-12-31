@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { EmptyState, defineIcon } from '@atom-forge/ui';
-	import { Inbox, Search, FolderOpen } from 'lucide-svelte';
+	import { Inbox, Search, FolderOpen } from '@lucide/svelte';
 </script>
 
 <div class="flex flex-col gap-8 divide-y divide-frame">

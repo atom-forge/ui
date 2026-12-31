@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {Card} from "@atom-forge/ui";
-	import {ArrowRight, Book} from "lucide-svelte";
+	import {ArrowRight, Book} from "@lucide/svelte";
 	import {NAV_GROUPS} from "../../site/nav";
 
 	const showcase = [

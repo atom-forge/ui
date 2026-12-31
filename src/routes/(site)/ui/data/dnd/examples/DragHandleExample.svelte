@@ -1,6 +1,6 @@
 <script lang="ts">
     import { SortableList } from '@atom-forge/ui';
-    import { GripVertical } from "lucide-svelte";
+    import { GripVertical } from "@lucide/svelte";
 
     let items = $state<Task[]>([
         { id: "1", title: "Design system tokens" },

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Timeline } from '@atom-forge/ui';
-	import { Check, Package, Truck, Home } from 'lucide-svelte';
+	import { Check, Package, Truck, Home } from '@lucide/svelte';
 
 	const steps = [
 		{ label: 'Ordered', icon: Package, done: true },

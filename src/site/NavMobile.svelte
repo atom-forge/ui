@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Atom, Button, defineIcon, getDrawerManager } from '@atom-forge/ui';
-	import { X } from 'lucide-svelte';
+	import { X } from '@lucide/svelte';
 	import ThemeSwitch from './ThemeSwitch.svelte';
 	import NavTree from './NavTree.svelte';
 	import type { MenuItem } from './nav-types';

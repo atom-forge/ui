@@ -1,6 +1,6 @@
 <script lang="ts">
-	import ChevronDown from 'lucide-svelte/icons/chevron-down';
-	import ChevronUp from 'lucide-svelte/icons/chevron-up';
+	import ChevronDown from '@lucide/svelte/icons/chevron-down';
+	import ChevronUp from '@lucide/svelte/icons/chevron-up';
 	import {untrack} from 'svelte';
 
 	type RoundProp = false | 0 | 5 | 10 | 15 | 20 | 30 | number[];

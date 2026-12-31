@@ -25,7 +25,7 @@ Complete component with reactive lane arrays, typed row snippets, handle-only dr
 ```sveltehtml
 <script lang="ts">
   import { Button, SortableGroup, SortableList } from '@atom-forge/ui';
-  import { Inbox } from 'lucide-svelte';
+  import { Inbox } from '@lucide/svelte';
 
   type Task = { id: string; title: string };
 

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {Card, Skeleton} from '@atom-forge/ui';
-	import {Image} from 'lucide-svelte';
+	import {Image} from '@lucide/svelte';
 </script>
 
 <!-- Card skeleton -->

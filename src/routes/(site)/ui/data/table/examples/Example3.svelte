@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {Table, TableSettings, Button, getPopupManager, type ColumnDef} from '@atom-forge/ui';
-	import {Settings} from "lucide-svelte";
+	import {Settings} from "@lucide/svelte";
 
 	type User = {
 		id: number;

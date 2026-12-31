@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { TreeView } from "@atom-forge/ui";
-	import {File, Folder, Music, Image as Photo} from "lucide-svelte";
+	import {File, Folder, Music, Image as Photo} from "@lucide/svelte";
 
 	const treeData = [
 		{

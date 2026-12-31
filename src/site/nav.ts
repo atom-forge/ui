@@ -7,7 +7,7 @@ import {
 	Tag, Tags, TextCursorInput, ToggleLeft, UserCircle, Users, Heart, Scale, MonitorSmartphone,
 	Settings2, Server, Blocks, Cpu, Settings, Crown, FilePen, Table2, Image as ImageIcon, Palette, ChevronDown,
 	Rows4, Menu, Layers, Shield, Box, MonitorCheck, Contact, Mail, Shapes, Binary, Type, AlignLeft,
-} from "lucide-svelte";
+} from "@lucide/svelte";
 import type {MenuItem} from "./nav-types";
 
 export type NavItem = {

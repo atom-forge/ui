@@ -115,12 +115,12 @@ A `micro` szűk helyekre való, például táblázatsorok műveleteihez, kárty�
 
 ## Ikonok
 
-Bármelyik `lucide-svelte` ikonkomponenst közvetlenül átadhatod — nem kell wrapper.
+Bármelyik `@lucide/svelte` ikonkomponenst közvetlenül átadhatod — nem kell wrapper.
 Ha csak `icon`-t adsz meg (`label`, `endIcon` és `children` nélkül), a gomb automatikusan négyzet alakú lesz.
 
 ```sveltehtml
 <script lang="ts">
-  import { Plus, ArrowRight, Trash } from 'lucide-svelte';
+  import { Plus, ArrowRight, Trash } from '@lucide/svelte';
 </script>
 
 <Button icon={Plus} label="Add item" />
@@ -214,7 +214,7 @@ A `ButtonBar` csoportba fogja a gombokat. A gyerekelemeket CSS-sel csoportosítj
 ```sveltehtml
 <script lang="ts">
 import { ButtonBar, Button } from '@atom-forge/ui';
-import { Bold, Italic, Underline } from 'lucide-svelte';
+import { Bold, Italic, Underline } from '@lucide/svelte';
 </script>
 
 <ButtonBar>

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {Avatar, Button, Card, Checkbox, Input, NativeSelect, RadioButton, RadioGroup, Slider, Switch, getDrawerManager, getToastManager, Field} from "@atom-forge/ui";
-	import {Bell, Save, Key, Palette, Trash, User} from 'lucide-svelte';
+	import {Bell, Save, Key, Palette, Trash, User} from '@lucide/svelte';
 
 	const drawer = getDrawerManager();
 	const toast = getToastManager();

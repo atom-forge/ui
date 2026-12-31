@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {MultiSelect} from '@atom-forge/ui';
-	import {X} from 'lucide-svelte';
+	import {X} from '@lucide/svelte';
 	import {Icon} from '@atom-forge/ui';
 
 	const colors = [

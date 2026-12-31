@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Tab, TabList, TabPanel, TabPanels, Tabs } from '@atom-forge/ui';
-	import {Bell, Settings, User} from 'lucide-svelte';
+	import {Bell, Settings, User} from '@lucide/svelte';
 </script>
 
 <Tabs initialTabId="profile">

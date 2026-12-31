@@ -1,7 +1,7 @@
 <script lang="ts">
 	import {Field, Textarea, Button, ButtonBar, defineIcon} from '@atom-forge/ui';
 	import type {TextareaAPI} from '@atom-forge/ui';
-	import {Bold, Italic, Code} from 'lucide-svelte';
+	import {Bold, Italic, Code} from '@lucide/svelte';
 
 	let text = $state('Hello **world**!');
 	let api: TextareaAPI;

@@ -1,6 +1,6 @@
 <script lang="ts">
     import { SortableList, SortableGroup } from '@atom-forge/ui';
-    import { Inbox, CircleCheck, Archive } from "lucide-svelte";
+    import { Inbox, CircleCheck, Archive } from "@lucide/svelte";
 
     type Task = { id: string; title: string };
 

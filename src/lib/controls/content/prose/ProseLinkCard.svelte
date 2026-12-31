@@ -1,6 +1,6 @@
 <script lang="ts">
-	import ExternalLink from 'lucide-svelte/icons/external-link';
-	import Link from 'lucide-svelte/icons/link';
+	import ExternalLink from '@lucide/svelte/icons/external-link';
+	import Link from '@lucide/svelte/icons/link';
 	import {as} from '@atom-forge/svelte-helpers';
 
 	let { url, title, description, favicon }: {

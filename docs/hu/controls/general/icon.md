@@ -1,12 +1,12 @@
 # Icon
 
-Vékony wrapper `lucide-svelte`, inline SVG és SVG URL ikonok köré, egységes méretezéssel és az `IconDefinition` módosítók támogatásával.
+Vékony wrapper `@lucide/svelte`, inline SVG és SVG URL ikonok köré, egységes méretezéssel és az `IconDefinition` módosítók támogatásával.
 
 ## Importálás
 
 ```ts
 import { Icon, defineIcon, svgIcon } from '@atom-forge/ui';
-import { Plus } from 'lucide-svelte';
+import { Plus } from '@lucide/svelte';
 ```
 
 ---

@@ -3,8 +3,8 @@
 	import {twMerge} from "tailwind-merge";
 	import SliderView from "../../forms/slider/SliderView.svelte";
 	import Button from "../../general/button/Button.svelte";
-	import ChevronLeft from "lucide-svelte/icons/chevron-left";
-	import ChevronRight from "lucide-svelte/icons/chevron-right";
+	import ChevronLeft from "@lucide/svelte/icons/chevron-left";
+	import ChevronRight from "@lucide/svelte/icons/chevron-right";
 	import {untrack} from "svelte";
 
 	let {

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Button, defineIcon, getToastManager } from "@atom-forge/ui";
-	import {Heart} from "lucide-svelte";
+	import {Heart} from "@lucide/svelte";
 
 	const toastManager = getToastManager();
 

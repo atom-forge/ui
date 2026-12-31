@@ -14,7 +14,7 @@ Kódoló AI-ágensek: feladatalapú olvasási sorrendért kezdjétek az [AI Cons
 - SvelteKit
 - Tailwind CSS 4
 
-A Svelte és a SvelteKit deklarált peer dependency. A Tailwind CSS 4 a felhasználó alkalmazás stílusbeállításának része. A könyvtár a `lucide-svelte`-et és a `tailwind-merge`-et dependencyként deklarálja; ha az alkalmazásod bármelyiket közvetlenül importálja, vedd fel az alkalmazás saját függőségei közé is.
+A Svelte és a SvelteKit deklarált peer dependency. A Tailwind CSS 4 a felhasználó alkalmazás stílusbeállításának része. A könyvtár a `@lucide/svelte`-et és a `tailwind-merge`-et dependencyként deklarálja; ha az alkalmazásod bármelyiket közvetlenül importálja, vedd fel az alkalmazás saját függőségei közé is.
 
 ### Opcionális: prose komponensek (`content/prose`)
 
@@ -161,7 +161,7 @@ A névtér tulajdonságai TypeScriptben readonly-k, és megőrzik az eredeti kom
 ```sveltehtml
 <script lang="ts">
   import { Button } from '@atom-forge/ui';
-  import { Plus, Trash } from 'lucide-svelte';
+  import { Plus, Trash } from '@lucide/svelte';
 </script>
 
 <Button label="Add item" icon={Plus}/>
@@ -179,7 +179,7 @@ A `getThemeManager()` bárhol elérhető a `<Root>` fán belül. Közvetlenül a
 ```sveltehtml
 <script lang="ts">
   import { getThemeManager, Switch } from '@atom-forge/ui';
-  import { Moon, Sun } from 'lucide-svelte';
+  import { Moon, Sun } from '@lucide/svelte';
 
   const theme = getThemeManager();
 </script>

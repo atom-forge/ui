@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {Avatar, Button, Chip, Tooltip, getDrawerManager} from "@atom-forge/ui";
-	import {Mail, Phone, Star} from 'lucide-svelte';
+	import {Mail, Phone, Star} from '@lucide/svelte';
 	import ContactDrawer from '../ContactDrawer.svelte';
 
 	let {search = ''}: {search?: string} = $props();

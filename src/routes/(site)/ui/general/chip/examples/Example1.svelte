@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Chip, defineIcon, getToastManager } from '@atom-forge/ui';
-	import { CircleCheck, Info, AlertTriangle, Flame, Hand } from 'lucide-svelte';
+	import { CircleCheck, Info, AlertTriangle, Flame, Hand } from '@lucide/svelte';
 
 	const toastManager = getToastManager();
 </script>

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {defineIcon, Switch} from "@atom-forge/ui";
-	import {Check, X} from "lucide-svelte";
+	import {Check, X} from "@lucide/svelte";
 </script>
 <div class="flex flex-row gap-4">
 	<Switch icons={ {on: defineIcon(Check, 8), off: defineIcon(X, 8)} }/>

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {Avatar, Card, Chip, DatePicker, Icon, TreeView, defineIcon, type TreeNode} from "@atom-forge/ui";
-	import {Briefcase, Building, Lightbulb, Calendar, Users, UserCheck} from "lucide-svelte";
+	import {Briefcase, Building, Lightbulb, Calendar, Users, UserCheck} from "@lucide/svelte";
 
 	type Member = {
 		name: string;

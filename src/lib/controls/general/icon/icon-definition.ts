@@ -1,12 +1,14 @@
-import type { IconEvents, IconProps, IconSlots } from "lucide-svelte";
-import type { SvelteComponent } from "svelte";
+import type { Component, SvelteComponent } from "svelte";
 
 export const ICON_STROKE_DEFAULT = 4;
-export type IconComponent = typeof SvelteComponent<
-  IconProps,
-  IconEvents,
-  IconSlots
->;
+
+/**
+ * An icon component: it receives `size`, `strokeWidth` and `class`. Both function components (`@lucide/svelte`)
+ * and class-typed ones (the deprecated `lucide-svelte`) are accepted.
+ */
+export type IconComponent =
+  | Component<any, any, any>
+  | typeof SvelteComponent<any, any, any>;
 
 abstract class SvgIconBase {
   protected _classes = "";

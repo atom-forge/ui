@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Timeline, Card } from '@atom-forge/ui';
-	import { CheckCircle, Clock, Circle } from 'lucide-svelte';
+	import { CheckCircle, Clock, Circle } from '@lucide/svelte';
 
 	type Status = 'done' | 'active' | 'pending';
 

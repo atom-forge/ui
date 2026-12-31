@@ -1,5 +1,5 @@
 <script lang="ts">
-	import {GripHorizontal, GripVertical} from 'lucide-svelte';
+	import {GripHorizontal, GripVertical} from '@lucide/svelte';
 	import {SortableGroup, SortableList} from '../../../lib/controls/data/sortable';
 	import TagEditor from '../../../lib/controls/forms/tag-editor/TagEditor.svelte';
 	import MultiSelect from '../../../lib/controls/forms/multi-select/MultiSelect.svelte';

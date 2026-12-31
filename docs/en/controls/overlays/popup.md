@@ -148,7 +148,7 @@ Wrap popup content in `<PopupContainer>` to create an isolated child manager. Th
 <!-- NestedMenu.svelte: rendered as a descendant of a scoped PopupContainer -->
 <script lang="ts">
   import { Button, Card, getPopupManager } from '@atom-forge/ui';
-  import { ChevronRight } from 'lucide-svelte';
+  import { ChevronRight } from '@lucide/svelte';
   const popupManager = getPopupManager();
 </script>
 

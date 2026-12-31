@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Field, Input } from '@atom-forge/ui';
-	import { Lock } from 'lucide-svelte';
+	import { Lock } from '@lucide/svelte';
 
 	let password = $state('');
 	let weak = $derived(password.length > 0 && password.length < 8);

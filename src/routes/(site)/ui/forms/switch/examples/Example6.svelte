@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {Switch} from "@atom-forge/ui";
-	import {Sun} from "lucide-svelte";
+	import {Sun} from "@lucide/svelte";
 </script>
 <div class="flex flex-row gap-4">
 	<Switch disabled/>

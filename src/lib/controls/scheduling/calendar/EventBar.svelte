@@ -3,7 +3,7 @@
 	import { dnd } from '../../../helpers/actions';
 	import { Icon } from '../../general/icon';
 	import { getCalendarCtx } from './context.ts';
-	import GripVertical from 'lucide-svelte/icons/grip-vertical';
+	import GripVertical from '@lucide/svelte/icons/grip-vertical';
 	import type { EventSlot } from './types.ts';
 
 	let { slot }: { slot: EventSlot } = $props();

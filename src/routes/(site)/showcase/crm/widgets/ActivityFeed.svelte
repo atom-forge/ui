@@ -3,7 +3,7 @@
 	import {
 		UserPlus, Mail, Phone, ArrowRight,
 		Star, FileText, CircleCheck, Plus, X
-	} from 'lucide-svelte';
+	} from '@lucide/svelte';
 
 	type ActivityType = 'added' | 'emailed' | 'called' | 'moved' | 'starred' | 'note' | 'closed';
 

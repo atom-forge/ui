@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Button, CommandPalette, defineIcon, getModalManager, type CommandItem } from '@atom-forge/ui';
-	import { FileText, Search, Save } from 'lucide-svelte';
+	import { FileText, Search, Save } from '@lucide/svelte';
 
 	const modal = getModalManager();
 	let selected = $state('No command selected');

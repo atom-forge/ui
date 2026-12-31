@@ -1,5 +1,5 @@
 <script lang="ts">
-	import {ExternalLink} from 'lucide-svelte';
+	import {ExternalLink} from '@lucide/svelte';
 	import {GridTable, type GridTableColumnDef, type GridTableSort} from '../../../lib/dev/grid-table';
 	import {Button} from '../../../lib/controls/general/button';
 	import {Chip} from '../../../lib/controls/general/chip';

@@ -1,7 +1,7 @@
 <script lang="ts">
 	import {Button, getModalManager, getToastManager} from "@atom-forge/ui";
 	import {CommandPalette, type CommandItem} from '@atom-forge/ui';
-	import {Bell, FileSearch, Moon, Sun, Trash} from "lucide-svelte";
+	import {Bell, FileSearch, Moon, Sun, Trash} from "@lucide/svelte";
 
 	const modal = getModalManager();
 	const toast = getToastManager();

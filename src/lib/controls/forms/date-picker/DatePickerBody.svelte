@@ -1,7 +1,7 @@
 <script lang="ts">
 	import {Button} from '../../general/button';
-	import ChevronLeft from 'lucide-svelte/icons/chevron-left';
-	import ChevronRight from 'lucide-svelte/icons/chevron-right';
+	import ChevronLeft from '@lucide/svelte/icons/chevron-left';
+	import ChevronRight from '@lucide/svelte/icons/chevron-right';
 	import {untrack} from 'svelte';
 	import {twMerge} from 'tailwind-merge';
 

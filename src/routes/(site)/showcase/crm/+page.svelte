@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {Button, Input, Tabs, TabList, Tab, getModalManager, getToastManager} from "@atom-forge/ui";
-	import {Plus, Search, Users} from 'lucide-svelte';
+	import {Plus, Search, Users} from '@lucide/svelte';
 	import KpiBar from './widgets/KpiBar.svelte';
 	import MonthlySales from './widgets/MonthlySales.svelte';
 	import Q4Goals from './widgets/Q4Goals.svelte';

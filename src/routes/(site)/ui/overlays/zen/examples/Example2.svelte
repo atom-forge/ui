@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { Zen, Field, Textarea, Button, ButtonBar } from '@atom-forge/ui';
 	import type { TextareaAPI } from '@atom-forge/ui';
-	import { Bold, Italic, Code, Maximize } from 'lucide-svelte';
+	import { Bold, Italic, Code, Maximize } from '@lucide/svelte';
 
 	let code = $state('# Hello World\n\nThis is a **markdown** editor.\n\nStart typing...');
 	let zenActive = $state(false);

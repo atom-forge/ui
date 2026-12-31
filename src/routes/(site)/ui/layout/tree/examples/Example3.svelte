@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { TreeView, type TreeDndOptions, type TreeMove, type TreeNode } from '@atom-forge/ui';
-	import { File, Folder } from 'lucide-svelte';
+	import { File, Folder } from '@lucide/svelte';
 
 	let data = $state<TreeNode[]>([
 		{ id: 'drafts', label: 'Drafts', type: 'folder', icon: Folder, children: [

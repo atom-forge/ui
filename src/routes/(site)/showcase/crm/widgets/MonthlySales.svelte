@@ -1,6 +1,6 @@
 <script lang="ts">
 	import {BarChart, Button, Card, FlipCard, Table, createRowBarChartStyle, type ColumnDef} from "@atom-forge/ui";
-	import {Repeat} from 'lucide-svelte';
+	import {Repeat} from '@lucide/svelte';
 
 	const monthlySalesData = [
 		{label: 'Jan', values: [{value: 150}, {value: 120}]},

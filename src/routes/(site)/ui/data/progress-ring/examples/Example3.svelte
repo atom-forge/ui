@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { ProgressRing, Slider } from '@atom-forge/ui';
-	import { CheckCircle } from 'lucide-svelte';
+	import { CheckCircle } from '@lucide/svelte';
 
 	let value = $state(65);
 </script>

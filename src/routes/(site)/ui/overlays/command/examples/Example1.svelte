@@ -3,7 +3,7 @@
 	import {CommandPalette, type CommandItem} from '@atom-forge/ui';
 	import {
 		Book, Palette, LayoutDashboard, Settings, User
-	} from "lucide-svelte";
+	} from "@lucide/svelte";
 
 	const modal = getModalManager();
     const toast = getToastManager();

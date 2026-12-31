@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Button, Card, getPopupManager, PopupContainer, getToastManager } from '@atom-forge/ui';
-	import {Instagram, ChevronRight, Mailbox, UserCircle, Users, UserCheck, UserX} from "lucide-svelte";
+	import {Camera, ChevronRight, Mailbox, UserCircle, Users, UserCheck, UserX} from "@lucide/svelte";
 
 	const popupManager = getPopupManager();
 	const toastManager = getToastManager();
@@ -34,7 +34,7 @@
 		{@const popupManager = getPopupManager()}
 		<Card class="p-1 flex flex-col gap-0" elevate={5}>
 			<Button ghost compact icon={Mailbox} label="Email" onclick={() => popupManager.resolveRoot('share-via-email')}/>
-			<Button ghost compact icon={Instagram} label="Instagram" onclick={() => popupManager.resolveRoot('share-via-instagram')}/>
+			<Button ghost compact icon={Camera} label="Instagram" onclick={() => popupManager.resolveRoot('share-via-instagram')}/>
 		</Card>
 	</PopupContainer>
 {/snippet}

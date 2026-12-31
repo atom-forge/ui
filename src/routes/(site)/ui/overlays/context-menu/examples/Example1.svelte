@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { ContextMenu, getPopupManager, getToastManager, type ContextMenuItemConfig } from '@atom-forge/ui';
-	import {Instagram, ExternalLink, Mailbox, UserCircle, Users, UserCheck, UserX} from 'lucide-svelte';
+	import {Camera, ExternalLink, Mailbox, UserCircle, Users, UserCheck, UserX} from '@lucide/svelte';
 
 
 	const popupManager = getPopupManager();
@@ -15,7 +15,7 @@
 			label: 'Share',
 			submenu: [
 				{icon: Mailbox, label: 'Email', resolveWith: 'share-via-email'},
-				{icon: Instagram, label: 'Instagram', resolveWith: 'share-via-instagram'}
+				{icon: Camera, label: 'Instagram', resolveWith: 'share-via-instagram'}
 			]
 		},
 		{

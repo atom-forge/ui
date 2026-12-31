@@ -26,7 +26,7 @@ Teljes oldalkomponens a Root alatt. A kis oldalméret miatt a lapozás backend n
 ```sveltehtml
 <script lang="ts">
   import { Card, EmptyState, Field, Input, Pagination, Table, type ColumnDef } from '@atom-forge/ui';
-  import { Search } from 'lucide-svelte';
+  import { Search } from '@lucide/svelte';
 
   type Person = { id: number; name: string; role: string };
   const searchId = $props.id();
